@@ -411,7 +411,7 @@ content   APPEARANCE
           └──────────────────────────┘
           ABOUT
           ┌──────────────────────────┐
-          │ ▣ Kallo 0.3.3           › │
+          │ ▣ Kallo 0.3.5           › │
           │ Open source · free        │
           │ issues and PRs welcome    │
           └──────────────────────────┘
